@@ -1,1 +1,1 @@
-### Wareyki
+### Found the _solution_ of a **problem** that you encountered, share it.
