@@ -1,6 +1,7 @@
-#                    Welcome to warey's wiki!
+#                    Welcome to Warey's wiki!
 
+**Wareyki** is a wiki made to discuss the **BIGGEST** problems and it's full of solutions to those problems (if they've been solved). Most of the time the wiki is community-driven, which is the case for Wareyki.
 
- **The rules**: they are pretty simple:
-  * **You must help people**, not the reverse (e.g: you tell someone to type "rm -rf / --no-preserve-root" because it will make their computer lighter);
-  * **You should also contribute to the problems that you have seen** (e.g: You have been stuck waiting for the kernel to update, and you found the solution to it, then please create a page in this wiki to tell people the **problem** and the _solution_)
+### **The rules**
+* **You must help people**, not the reverse (e.g: you tell someone to type "rm -rf / --no-preserve-root" in the terminal because it will make their computer lighter);
+* **Wareyki is a place of knowledge sharing**, not a café.
